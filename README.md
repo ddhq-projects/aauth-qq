@@ -1,6 +1,8 @@
 # AAuth QQ — QQ Connect для AAuth
 
-Отдельный addon к `aauth`, регистрирующий только провайдера `qq` (QQ Connect
+Базовый плагин (обязателен): [AAuth](https://github.com/ddhq-projects/aauth).
+
+Отдельный addon к [AAuth](https://github.com/ddhq-projects/aauth), регистрирующий только провайдера `qq` (QQ Connect
 OAuth 2.0 через `HybridOAuthProvider` и тонкий `QQDriver` поверх
 `\Hybridauth\Provider\QQ` из HybridAuth 3.13, поставляемого core).
 

@@ -3,6 +3,7 @@
 /**
  * Plugin Name: AAuth QQ
  * Description: QQ social login provider addon for AAuth.
+ * Plugin URI: https://github.com/ddhq-projects/aauth
  * Version: 0.1.0
  * Requires at least: 6.4
  * Requires PHP: 8.2

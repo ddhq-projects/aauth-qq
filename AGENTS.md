@@ -1,6 +1,6 @@
 # AGENTS: `aauth-qq`
 
-Отдельный addon к `aauth`: только QQ Connect. Общие пользователи, связи,
+Отдельный addon к [AAuth](https://github.com/ddhq-projects/aauth): только QQ Connect. Общие пользователи, связи,
 flow, сессии, настройки, аудит и HTTP-транспорт остаются в core.
 
 - Не создавать здесь JWT, cookie-сессии, таблицы пользователей, отдельный
